@@ -62,6 +62,6 @@ def signup_for_activity(activity_name: str, email: str):
     # Get the specific activity
     activity = activities[activity_name]
 
-    # Add student
+   # Add student
     activity["participants"].append(email)
     return {"message": f"Signed up {email} for {activity_name}"}
