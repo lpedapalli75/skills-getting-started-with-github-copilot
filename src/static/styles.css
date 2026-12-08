@@ -74,6 +74,66 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.participants {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background-color: #eef2ff;
+  border-radius: 4px;
+}
+
+.participants h5 {
+  margin-bottom: 4px;
+  color: #1a237e;
+  font-size: 0.9rem;
+}
+
+.participants ul {
+  list-style: none;
+  color: #39435f;
+  overflow-wrap: anywhere;
+}
+
+.participants li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.participant-delete {
+  display: inline-flex;
+  flex-shrink: 0;
+  padding: 5px;
+  background-color: transparent;
+  color: #a32121;
+}
+
+.participant-delete:hover {
+  background-color: #fce4e4;
+}
+
+.participant-delete:focus-visible {
+  outline: 2px solid #a32121;
+  outline-offset: 2px;
+}
+
+.participant-delete:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.activity-card .participants-error {
+  margin-bottom: 0;
+  color: #c62828;
+  font-size: 0.9rem;
+}
+
+.activity-card .participants-empty {
+  margin-bottom: 0;
+  color: #596579;
+  font-size: 0.9rem;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
